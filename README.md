@@ -14,14 +14,14 @@ Altyazısı olmayan videoya altyazı yazan, Windows için ücretsiz video oynat�
 - **VLC'nin motoru:** Görüntüyü açık kaynak libVLC oynatır. Ayrıca VLC kurman gerekmez.
 
 ## Kurulum
-1. `SLMediaPlayer-Setup-1.0.0.exe` dosyasını indir ve çalıştır. Yönetici izni gerekmez.
+1. `SLMediaPlayer-Setup-1.0.1.exe` dosyasını indir ve çalıştır. Yönetici izni gerekmez.
 2. Kurulum dosyası imzalı değil. SmartScreen uyarırsa **Ek bilgi → Yine de çalıştır**.
-3. Altyazıyı ilk istediğinde gereken bileşenler onayınla iner: NVIDIA kartta yaklaşık 3,4 GB, diğerlerinde 2,3 GB. Sonrasında internet gerekmez.
+3. Altyazıyı ilk istediğinde gereken bileşenler onayınla iner: NVIDIA kartta yaklaşık 3,4 GB, diğerlerinde 2,3 GB. Sonrasında altyazı için internet gerekmez.
 
 Windows 10 ve 11 (64-bit). NVIDIA kart olmadan da altyazı üretir, çok daha yavaş.
 
 ## Gizlilik
-Hesap ve telemetri yok. Videoların ve izleme geçmişin bilgisayarından çıkmaz.
+Hesap ve telemetri yok. Program açılışta yalnızca GitHub'daki sürüm listesine bakar; Ayarlar'dan kapatabilirsin. Videoların ve izleme geçmişin bilgisayarından çıkmaz.
 
 ## Lisanslar
 Kullanılan bileşenler [LISANSLAR.txt](LISANSLAR.txt) dosyasında. Çeviri modeli NLLB-200 (CC-BY-NC 4.0) ticari kullanıma kapalıdır. VideoLAN ile bağlantısı yoktur.
