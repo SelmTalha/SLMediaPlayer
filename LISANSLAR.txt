@@ -1,0 +1,12 @@
+SLMediaPlayer şu açık kaynak bileşenleri kullanır:
+
+VLC / libVLC (VideoLAN)            LGPL 2.1+, bazı eklentiler GPL 2+   https://www.videolan.org  (kaynak: https://code.videolan.org/videolan/vlc)
+  Lisans metni: vlc\COPYING.txt
+
+Sesten altyazı kurulursa resmî kaynaklardan indirilir:
+Python 3.11                        PSF lisansı                         https://www.python.org
+faster-whisper, CTranslate2        MIT                                 https://github.com/SYSTRAN/faster-whisper
+Whisper large-v3-turbo             MIT                                 https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo
+NLLB-200 600M (Meta)               CC-BY-NC 4.0, TİCARİ KULLANILAMAZ   https://huggingface.co/facebook/nllb-200-distilled-600M
+NVIDIA cuBLAS, cuDNN               NVIDIA yazılım lisansı              https://pypi.org/project/nvidia-cublas-cu12
+PyAV, ONNX Runtime, NumPy ve diğer Python paketleri kendi lisanslarıyla gelir.
